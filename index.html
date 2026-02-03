@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TapToSettle — Settle minor car accidents without insurance claims</title>
+    <meta
+      name="description"
+      content="TapToSettle helps drivers resolve minor property-damage accidents on the spot with photo evidence, digital signatures, payment plans, and a PDF settlement agreement."
+    />
+    <style>
+      :root{
+        --bg:#0b1220;
+        --card:#0f1b33;
+        --muted:#98a2b3;
+        --text:#e6e8ee;
+        --accent:#6a7cff;
+        --accent2:#39d98a;
+        --border: rgba(255,255,255,.08);
+      }
+      *{box-sizing:border-box}
+      body{
+        margin:0;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+        background: radial-gradient(1200px 700px at 20% -10%, rgba(106,124,255,.35), transparent 60%),
+                    radial-gradient(900px 600px at 90% 10%, rgba(57,217,138,.25), transparent 55%),
+                    var(--bg);
+        color:var(--text);
+      }
+      a{color:inherit}
+      .wrap{max-width:1100px;margin:0 auto;padding:28px 18px 60px}
+      header{
+        display:flex;align-items:center;justify-content:space-between;gap:12px;
+      }
+      .brand{
+        display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px
+      }
+      .logo{
+        width:36px;height:36px;border-radius:10px;
+        background: linear-gradient(135deg, var(--accent), rgba(57,217,138,.9));
+        box-shadow: 0 10px 30px rgba(106,124,255,.25);
+      }
+      .pill{
+        border:1px solid var(--border);
+        background: rgba(255,255,255,.04);
+        padding:8px 12px;border-radius:999px;
+        font-size:13px;color:var(--muted)
+      }
+      .hero{
+        margin-top:34px;
+        display:grid;grid-template-columns: 1.15fr .85fr;gap:18px;
+      }
+      @media (max-width: 900px){
+        .hero{grid-template-columns:1fr}
+      }
+      .card{
+        border:1px solid var(--border);
+        background: rgba(15,27,51,.75);
+        backdrop-filter: blur(10px);
+        border-radius:18px;
+        padding:22px;
+        box-shadow: 0 20px 70px rgba(0,0,0,.35);
+      }
+      h1{margin:0 0 10px;font-size:40px;line-height:1.08}
+      @media (max-width: 520px){
+        h1{font-size:32px}
+      }
+      p{margin:0;color:var(--muted);line-height:1.55}
+      .ctaRow{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+      .btn{
+        display:inline-flex;align-items:center;justify-content:center;gap:8px;
+        padding:11px 14px;border-radius:12px;
+        border:1px solid var(--border);
+        text-decoration:none;font-weight:700;font-size:14px;
+        background: rgba(255,255,255,.04);
+      }
+      .btnPrimary{
+        background: linear-gradient(135deg, rgba(106,124,255,.95), rgba(106,124,255,.6));
+        border-color: rgba(106,124,255,.45);
+      }
+      .btnGhost:hover,.btnPrimary:hover{transform: translateY(-1px)}
+      .grid3{display:grid;grid-template-columns: repeat(3,1fr);gap:14px;margin-top:14px}
+      @media (max-width: 900px){ .grid3{grid-template-columns:1fr} }
+      .kpi{display:flex;flex-direction:column;gap:4px}
+      .kpi strong{font-size:16px}
+      .kpi span{color:var(--muted);font-size:13px}
+      .steps{margin-top:14px;display:grid;gap:10px}
+      .step{display:flex;gap:12px;align-items:flex-start}
+      .num{
+        width:28px;height:28px;border-radius:10px;
+        background: rgba(106,124,255,.18);
+        border:1px solid rgba(106,124,255,.35);
+        display:flex;align-items:center;justify-content:center;
+        font-weight:800;color:#cfd6ff;flex:0 0 auto;
+      }
+      .small{font-size:12px;color:var(--muted)}
+      .footer{
+        margin-top:18px;
+        display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;
+        color:var(--muted);font-size:12px
+      }
+      .tag{
+        display:inline-flex;gap:8px;align-items:center;
+        padding:8px 10px;border-radius:999px;
+        border:1px solid var(--border);
+        background: rgba(255,255,255,.03);
+        color:var(--muted);font-size:12px
+      }
+      .dot{width:8px;height:8px;border-radius:99px;background:var(--accent2)}
+      .legal{margin-top:12px;font-size:12px;color:var(--muted);line-height:1.5}
+      .hr{height:1px;background:var(--border);margin:18px 0}
+      .mono{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace}
+    </style>
+  </head>
+
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div>TapToSettle</div>
+        </div>
+        <div class="pill">Beta • Property damage only</div>
+      </header>
+
+      <section class="hero">
+        <div class="card">
+          <h1>Settle minor car accidents on the spot — without an insurance claim.</h1>
+          <p>
+            TapToSettle helps drivers resolve <strong>minor property-damage accidents</strong> with photo evidence,
+            payment plans, digital signatures, and an auto-generated PDF settlement agreement.
+          </p>
+
+          <div class="ctaRow">
+            <a class="btn btnPrimary" href="#contact">Request early access</a>
+            <a class="btn btnGhost" href="#how">How it works</a>
+          </div>
+
+          <div class="grid3">
+            <div class="kpi">
+              <strong>Evidence pack</strong>
+              <span>Photos/videos captured at the scene</span>
+            </div>
+            <div class="kpi">
+              <strong>Payment plan</strong>
+              <span>Down payment + monthly schedule</span>
+            </div>
+            <div class="kpi">
+              <strong>PDF agreement</strong>
+              <span>Signed + exported contract</span>
+            </div>
+          </div>
+
+          <div class="hr"></div>
+          <div class="tag"><span class="dot"></span>Built for small claims under a set cap (example: $2,000)</div>
+        </div>
+
+        <div class="card" id="how">
+          <h2 style="margin:0 0 10px;font-size:20px;">How it works</h2>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <div>
+                <strong>Confirm eligibility</strong>
+                <div class="small">Property damage only. No injuries. No tow. Both drivers agree.</div>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <div>
+                <strong>Capture evidence</strong>
+                <div class="small">Front/rear/sides, close-ups, plate, street context.</div>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <div>
+                <strong>Settle terms</strong>
+                <div class="small">Choose amount, down payment, and payment schedule.</div>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">4</div>
+              <div>
+                <strong>Sign and generate PDF</strong>
+                <div class="small">Both sign, and the settlement agreement is generated.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hr"></div>
+          <div class="small">
+            Case IDs look like: <span class="mono">TTS-XXXXXXX</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top:18px" id="contact">
+        <h2 style="margin:0 0 8px;font-size:20px;">Contact</h2>
+        <p>
+          For partnerships, beta access, or support:
+          <strong>support@taptosettle.com</strong>
+        </p>
+        <div class="legal">
+          <strong>Disclaimer:</strong> TapToSettle is not an insurance company and does not provide legal advice.
+          This product is intended for minor property-damage incidents where both parties voluntarily agree to settle.
+          If anyone is injured or unsafe, call emergency services and contact your insurer.
+        </div>
+      </section>
+
+      <div class="footer">
+        <div>© <span id="y"></span> TapToSettle</div>
+        <div>Made in the USA • Beta</div>
+      </div>
+    </div>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
